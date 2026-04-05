@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>マンガカイ スタジオ — MANGAKAI STUDIO</title>
+    <meta
+      name="description"
+      content="100+ covers across 9 genres. The story that never ends."
+    />
+    <meta property="og:title" content="マンガカイ スタジオ — MANGAKAI STUDIO" />
+    <meta property="og:description" content="The story that never ends." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/hero-collage.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="images/hero-collage.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Serif+JP:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. BG COLLAGE (keep existing) -->
+    <div class="bg-collage" id="bgCollage"></div>
+
+    <!-- 2. MANGA PANEL COLLAGE BACKGROUND -->
+    <div class="manga-collage" id="mangaCollage"></div>
+
+    <!-- 3. NAVBAR (updated links) -->
+    <nav class="navbar">
+      <a href="#" class="nav-logo">マンガカイ</a>
+      <div class="nav-links">
+        <a href="#about">Studio</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#genres">Genres</a>
+        <a href="#guide">Buy</a>
+        <a href="https://jup.ag/swap/SOL-MANGA" class="nav-buy" target="_blank"
+          >Buy $MANGA</a
+        >
+      </div>
+      <div class="nav-socials">
+        <a href="https://x.com/MangakaiJP" target="_blank">X</a>
+        <a href="https://tiktok.com/@mangakaiJP" target="_blank">TK</a>
+      </div>
+    </nav>
+
+    <!-- 4. CONTRACT ADDRESS -->
+    <div class="contract-address" id="ca" title="Click to copy">
+      CA: 5qJb9NqPCVzAyF8VGxxz8cJX76bLJYYKN3Ftofo5pump
+    </div>
+
+    <!-- 5. HERO (keep existing) -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">マンガカイ<span>STUDIO</span></h1>
+        <p class="hero-tagline">終わらない物語 — The Story That Never Ends</p>
+        <a
+          href="https://jup.ag/swap/SOL-MANGA"
+          class="cta-hero-btn"
+          target="_blank"
+          >Buy $MANGA</a
+        >
+        <p class="hero-ca" id="heroCa" title="Click to copy">
+          CA: 5qJb9NqPCVzAyF8VGxxz8cJX76bLJYYKN3Ftofo5pump
+        </p>
+      </div>
+      <div class="scroll-indicator">&#9660;</div>
+    </section>
+
+    <!-- 6. TICKER 1 — red (manga title names) -->
+    <div class="marquee-wrap ticker-red" style="--speed: 25s">
+      <div class="marquee-track">
+        <span class="marquee-item"
+          >剣と炎の勇者 <span class="sep">★</span></span
+        >
+        <span class="marquee-item">深淵の住人 <span class="sep">★</span></span>
+        <span class="marquee-item">鋼鉄の巨人 <span class="sep">★</span></span>
+        <span class="marquee-item"
+          >電脳都市2099 <span class="sep">★</span></span
+        >
+        <span class="marquee-item">森の記憶 <span class="sep">★</span></span>
+        <span class="marquee-item">断崖の決断 <span class="sep">★</span></span>
+        <span class="marquee-item">空戦録 <span class="sep">★</span></span>
+        <span class="marquee-item">消えた隣人 <span class="sep">★</span></span>
+        <span class="marquee-item">灰燼の戦士 <span class="sep">★</span></span>
+        <span class="marquee-item">魔王降臨 <span class="sep">★</span></span>
+        <!-- duplicate for seamless loop -->
+        <span class="marquee-item"
+          >剣と炎の勇者 <span class="sep">★</span></span
+        >
+        <span class="marquee-item">深淵の住人 <span class="sep">★</span></span>
+        <span class="marquee-item">鋼鉄の巨人 <span class="sep">★</span></span>
+        <span class="marquee-item"
+          >電脳都市2099 <span class="sep">★</span></span
+        >
+        <span class="marquee-item">森の記憶 <span class="sep">★</span></span>
+        <span class="marquee-item">断崖の決断 <span class="sep">★</span></span>
+        <span class="marquee-item">空戦録 <span class="sep">★</span></span>
+        <span class="marquee-item">消えた隣人 <span class="sep">★</span></span>
+        <span class="marquee-item">灰燼の戦士 <span class="sep">★</span></span>
+        <span class="marquee-item">魔王降臨 <span class="sep">★</span></span>
+      </div>
+    </div>
+
+    <!-- 7. TICKER 2 — gold reverse -->
+    <div class="marquee-wrap ticker-gold" style="--speed: 22s">
+      <div class="marquee-track reverse">
+        <span class="marquee-item"
+          >終わらない物語 <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >THE STORY NEVER ENDS <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >マンガカイ スタジオ <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >MANGAKAI STUDIO <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >毎時間、新しい世界 <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >A NEW WORLD EVERY HOUR <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >終わらない物語 <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >THE STORY NEVER ENDS <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >マンガカイ スタジオ <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >MANGAKAI STUDIO <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >毎時間、新しい世界 <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >A NEW WORLD EVERY HOUR <span class="sep">◆</span></span
+        >
+      </div>
+    </div>
+
+    <!-- 8. ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="section-title reveal">
+        <span class="en">The Studio</span>
+        スタジオについて
+      </div>
+      <p class="section-sub reveal">
+        東京から世界へ。終わらないアンソロジーが始まる。
+      </p>
+
+      <div class="about-content">
+        <div class="speech-bubble reveal">
+          「物語が先。全てはそこから始まる。」
+        </div>
+
+        <p class="about-text reveal">
+          <strong>2026年</strong>、マンガカイ スタジオが誕生した。
+          毎時間、新しいカバーアートとページが世界に届けられる。
+          少年、青年、ホラー、サイバーパンク、ロマンス —
+          <strong>全てのジャンルを一つのスタジオから</strong>。
+          一枚一枚に魂を込める。
+          $MANGAトークンは、この終わらない物語への参加証。
+        </p>
+
+        <div class="stats-row reveal">
+          <div class="stat-circle">
+            <div class="stat-num">24/日</div>
+            <div class="stat-label">毎日の新作</div>
+          </div>
+          <div class="stat-circle">
+            <div class="stat-num">9</div>
+            <div class="stat-label">ジャンル</div>
+          </div>
+          <div class="stat-circle">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">終わらない物語</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TICKER 3 — black SFX -->
+    <div class="marquee-wrap ticker-black" style="--speed: 30s">
+      <div class="marquee-track">
+        <span class="marquee-item">ドドドドド <span class="sep">⚡</span></span>
+        <span class="marquee-item">ゴゴゴゴゴ <span class="sep">⚡</span></span>
+        <span class="marquee-item">バァァァン <span class="sep">⚡</span></span>
+        <span class="marquee-item">ズガガガガ <span class="sep">⚡</span></span>
+        <span class="marquee-item">ドカァァン <span class="sep">⚡</span></span>
+        <span class="marquee-item">シュバッ <span class="sep">⚡</span></span>
+        <span class="marquee-item">ギュルルル <span class="sep">⚡</span></span>
+        <span class="marquee-item"
+          >メラメラメラ <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item">ドドドドド <span class="sep">⚡</span></span>
+        <span class="marquee-item">ゴゴゴゴゴ <span class="sep">⚡</span></span>
+        <span class="marquee-item">バァァァン <span class="sep">⚡</span></span>
+        <span class="marquee-item">ズガガガガ <span class="sep">⚡</span></span>
+        <span class="marquee-item">ドカァァン <span class="sep">⚡</span></span>
+        <span class="marquee-item">シュバッ <span class="sep">⚡</span></span>
+        <span class="marquee-item">ギュルルル <span class="sep">⚡</span></span>
+        <span class="marquee-item"
+          >メラメラメラ <span class="sep">⚡</span></span
+        >
+      </div>
+    </div>
+
+    <!-- 10. GALLERY (keep existing 18-image gallery) -->
+    <section class="section" id="gallery">
+      <div class="section-header reveal">
+        <span class="en">LATEST DROPS</span>
+        <span class="jp">最新カバー</span>
+      </div>
+      <div class="gallery-grid">
+        <!-- C,C,C -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/shonen-001.jpg"
+            alt="shonen_001"
+            loading="lazy"
+          />
+          <div class="caption">The sword chose him. He wasn't ready.</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/shonen-100.jpg"
+            alt="shonen_100"
+            loading="lazy"
+          />
+          <div class="caption">The last page of the first chapter.</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/horror-029.jpg"
+            alt="horror_029"
+            loading="lazy"
+          />
+          <div class="caption">
+            The village welcomed strangers. No one ever left.
+          </div>
+        </div>
+        <!-- P -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/pages/mecha-088.jpg"
+            alt="mecha_088_page"
+            loading="lazy"
+          />
+          <div class="caption">
+            Inside the cockpit, it was just him and the countdown.
+          </div>
+        </div>
+        <!-- C,C -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/horror-098.jpg"
+            alt="horror_098"
+            loading="lazy"
+          />
+          <div class="caption">Floor 13. The elevator didn't have one.</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/cyberpunk-039.jpg"
+            alt="cyberpunk_039"
+            loading="lazy"
+          />
+          <div class="caption">The last analog man in a digital world.</div>
+        </div>
+        <!-- P -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/pages/horror-085.jpg"
+            alt="horror_085_page"
+            loading="lazy"
+          />
+          <div class="caption">She turned around slowly. It was closer.</div>
+        </div>
+        <!-- C,C,C -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/cyberpunk-040.jpg"
+            alt="cyberpunk_040"
+            loading="lazy"
+          />
+          <div class="caption">She built a door. In the sky.</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/fantasy-051.jpg"
+            alt="fantasy_051"
+            loading="lazy"
+          />
+          <div class="caption">
+            The gate remembered everyone who entered. None who returned.
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/fantasy-060.jpg"
+            alt="fantasy_060"
+            loading="lazy"
+          />
+          <div class="caption">
+            The library had every book ever written. And one that wasn't.
+          </div>
+        </div>
+        <!-- P -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/pages/horror-090.jpg"
+            alt="horror_090_page"
+            loading="lazy"
+          />
+          <div class="caption">
+            It came from the deep. The deep wanted it back.
+          </div>
+        </div>
+        <!-- C,C -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/seinen-015.jpg"
+            alt="seinen_015"
+            loading="lazy"
+          />
+          <div class="caption">He walked until the road forgot his name.</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/shoujo-045.jpg"
+            alt="shoujo_045"
+            loading="lazy"
+          />
+          <div class="caption">
+            She pressed the flower in a book she'd never finish.
+          </div>
+        </div>
+        <!-- P -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/pages/seinen-084.jpg"
+            alt="seinen_084_page"
+            loading="lazy"
+          />
+          <div class="caption">The room remembered her. Nothing else did.</div>
+        </div>
+        <!-- C,C -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/sports-072.jpg"
+            alt="sports_072"
+            loading="lazy"
+          />
+          <div class="caption">The finish line didn't move. He did.</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/covers/mecha-065.jpg"
+            alt="mecha_065"
+            loading="lazy"
+          />
+          <div class="caption">
+            The blast was behind him. He didn't look back.
+          </div>
+        </div>
+        <!-- P,P -->
+        <div class="gallery-item reveal">
+          <img
+            src="images/pages/fantasy-092.jpg"
+            alt="fantasy_092_page"
+            loading="lazy"
+          />
+          <div class="caption">The door between worlds opened both ways.</div>
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="images/pages/cyberpunk-093.jpg"
+            alt="cyberpunk_093_page"
+            loading="lazy"
+          />
+          <div class="caption">
+            The screen showed her face. It wasn't her account.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. GENRES SECTION -->
+    <section class="section" id="genres" style="background: var(--mk-black)">
+      <div class="section-title reveal">
+        <span class="en">Our Genres</span>
+        マンガカイのジャンル
+      </div>
+      <p class="section-sub reveal">マンガカイが届ける、9つの世界。</p>
+
+      <div class="genres-grid">
+        <div class="genre-card reveal">
+          <span class="genre-num">壱</span>
+          <span class="genre-icon">⚔️</span>
+          <div class="genre-name">少年漫画</div>
+          <div class="genre-en">SHONEN</div>
+          <div class="genre-desc">
+            燃えろ。戦え。立ち上がれ。仲間のために、最後の一撃を。
+          </div>
+        </div>
+        <div class="genre-card reveal">
+          <span class="genre-num">弐</span>
+          <span class="genre-icon">🖤</span>
+          <div class="genre-name">青年漫画</div>
+          <div class="genre-en">SEINEN</div>
+          <div class="genre-desc">
+            正義は曖昧で、夜は長い。答えのない問いを抱えて歩く者たちの物語。
+          </div>
+        </div>
+        <div class="genre-card reveal">
+          <span class="genre-num">参</span>
+          <span class="genre-icon">👻</span>
+          <div class="genre-name">ホラー漫画</div>
+          <div class="genre-en">HORROR</div>
+          <div class="genre-desc">振り向くな。でも、もう遅い。</div>
+        </div>
+        <div class="genre-card reveal">
+          <span class="genre-num">肆</span>
+          <span class="genre-icon">🌸</span>
+          <div class="genre-name">少女漫画</div>
+          <div class="genre-en">SHOUJO</div>
+          <div class="genre-desc">言えなかった一言が、季節をまたいで届く。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. TICKER 4 — red reverse (authors) -->
+    <div class="marquee-wrap ticker-red" style="--speed: 18s">
+      <div class="marquee-track reverse">
+        <span class="marquee-item">田中 烈火 <span class="sep">★</span></span>
+        <span class="marquee-item">深澤 暗夜 <span class="sep">★</span></span>
+        <span class="marquee-item">氷室 殺意 <span class="sep">★</span></span>
+        <span class="marquee-item">桜庭 月光 <span class="sep">★</span></span>
+        <span class="marquee-item">黒崎 鋼 <span class="sep">★</span></span>
+        <span class="marquee-item">雪村 静香 <span class="sep">★</span></span>
+        <span class="marquee-item">赤城 炎 <span class="sep">★</span></span>
+        <span class="marquee-item">蒼井 嵐 <span class="sep">★</span></span>
+        <span class="marquee-item">田中 烈火 <span class="sep">★</span></span>
+        <span class="marquee-item">深澤 暗夜 <span class="sep">★</span></span>
+        <span class="marquee-item">氷室 殺意 <span class="sep">★</span></span>
+        <span class="marquee-item">桜庭 月光 <span class="sep">★</span></span>
+        <span class="marquee-item">黒崎 鋼 <span class="sep">★</span></span>
+        <span class="marquee-item">雪村 静香 <span class="sep">★</span></span>
+        <span class="marquee-item">赤城 炎 <span class="sep">★</span></span>
+        <span class="marquee-item">蒼井 嵐 <span class="sep">★</span></span>
+      </div>
+    </div>
+
+    <!-- 13. TICKER 5 — gold -->
+    <div class="marquee-wrap ticker-gold" style="--speed: 20s">
+      <div class="marquee-track">
+        <span class="marquee-item">恐れなし <span class="sep">◆</span></span>
+        <span class="marquee-item"
+          >WITHOUT FEAR <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >物語は止まらない <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >THE STORY DOESN'T STOP <span class="sep">◆</span></span
+        >
+        <span class="marquee-item">一瞬の永遠 <span class="sep">◆</span></span>
+        <span class="marquee-item"
+          >AN ETERNITY IN A MOMENT <span class="sep">◆</span></span
+        >
+        <span class="marquee-item">恐れなし <span class="sep">◆</span></span>
+        <span class="marquee-item"
+          >WITHOUT FEAR <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >物語は止まらない <span class="sep">◆</span></span
+        >
+        <span class="marquee-item"
+          >THE STORY DOESN'T STOP <span class="sep">◆</span></span
+        >
+        <span class="marquee-item">一瞬の永遠 <span class="sep">◆</span></span>
+        <span class="marquee-item"
+          >AN ETERNITY IN A MOMENT <span class="sep">◆</span></span
+        >
+      </div>
+    </div>
+
+    <!-- 14. HOW TO BUY SECTION -->
+    <section class="section steps-section" id="guide">
+      <div class="section-title reveal">
+        <span class="en">How to Buy $MANGA</span>
+        $MANGAの買い方
+      </div>
+      <p class="section-sub reveal">
+        4つのステップで、マンガカイのホルダーになる
+      </p>
+
+      <div class="steps-container">
+        <div class="step reveal">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>ウォレットを作成</h3>
+            <p>
+              PhantomまたはSolflareをダウンロード。Solanaウォレットを作成して、あなたの冒険が始まる。
+            </p>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>SOLを入手</h3>
+            <p>
+              取引所でSolanaを購入し、ウォレットに送金。これがマンガカイの世界への通行証。
+            </p>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>$MANGAにスワップ</h3>
+            <p>
+              コントラクトアドレスをコピーし、Jupiter/RaydiumでSOLを$MANGAにスワップ。マンガカイのホルダーになる。
+            </p>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>物語に参加する</h3>
+            <p>
+              $MANGAを持つことは、終わらない物語の一部になること。スタジオの成長と共に、あなたも成長する。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ca-box-wrap">
+        <div class="ca-box" id="ca-box">
+          <div class="ca-box-label">CONTRACT ADDRESS</div>
+          <div class="ca-box-addr">
+            5qJb9NqPCVzAyF8VGxxz8cJX76bLJYYKN3Ftofo5pump
+          </div>
+          <button
+            class="ca-copy-btn"
+            onclick="navigator.clipboard.writeText(document.querySelector('.ca-box-addr').textContent);this.textContent='コピー完了!';setTimeout(()=>this.textContent='コピー',2000)"
+          >
+            コピー
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. EPISODES -->
+    <div class="red-line"></div>
+    <section class="section" id="episodes">
+      <div class="section-header reveal">
+        <span class="en">NEW EPISODES COMING SOON</span>
+        <span class="jp">新エピソード近日公開</span>
+      </div>
+      <div class="episodes-grid">
+        <div class="episode-card">
+          <img src="images/covers/seinen-020.jpg" alt="Episode 1" />
+          <div class="episode-overlay">
+            <div class="play-btn">&#9654;</div>
+            <div class="episode-num">第1話</div>
+            <div class="episode-badge">COMING SOON</div>
+          </div>
+        </div>
+        <div class="episode-card">
+          <img src="images/covers/fantasy-059.jpg" alt="Episode 2" />
+          <div class="episode-overlay">
+            <div class="play-btn">&#9654;</div>
+            <div class="episode-num">第2話</div>
+            <div class="episode-badge">COMING SOON</div>
+          </div>
+        </div>
+        <div class="episode-card">
+          <img src="images/covers/horror-030.jpg" alt="Episode 3" />
+          <div class="episode-overlay">
+            <div class="play-btn">&#9654;</div>
+            <div class="episode-num">第3話</div>
+            <div class="episode-badge">COMING SOON</div>
+          </div>
+        </div>
+        <div class="episode-card">
+          <img src="images/covers/shoujo-050.jpg" alt="Episode 4" />
+          <div class="episode-overlay">
+            <div class="play-btn">&#9654;</div>
+            <div class="episode-num">第4話</div>
+            <div class="episode-badge">COMING SOON</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. CTA SECTION (enhanced) -->
+    <section class="cta-section" id="cta">
+      <div
+        class="deco-sfx"
+        style="
+          font-size: 120px;
+          top: -20px;
+          left: 5%;
+          transform: rotate(-10deg);
+        "
+      >
+        覚醒!
+      </div>
+      <div
+        class="deco-sfx"
+        style="
+          font-size: 80px;
+          bottom: 10px;
+          right: 5%;
+          transform: rotate(8deg);
+        "
+      >
+        開幕!
+      </div>
+      <h2 class="cta-title">マンガカイの世界へ</h2>
+      <p class="cta-sub">終わらない物語は、今始まる</p>
+      <a href="https://x.com/MangakaiJP" class="btn-primary" target="_blank"
+        >@MangakaiJP をフォロー ▶</a
+      >
+    </section>
+
+    <!-- 17. FINAL TICKER + MANGA BORDER -->
+    <div class="manga-border-top"></div>
+    <div class="marquee-wrap ticker-black" style="--speed: 35s">
+      <div class="marquee-track">
+        <span class="marquee-item"
+          >マンガカイ スタジオ <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item"
+          >MANGAKAI STUDIO <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item"
+          >終わらない物語 <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item"
+          >THE STORY NEVER ENDS <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item">恐れなし <span class="sep">⚡</span></span>
+        <span class="marquee-item"
+          >WITHOUT FEAR <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item"
+          >マンガカイ スタジオ <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item"
+          >MANGAKAI STUDIO <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item"
+          >終わらない物語 <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item"
+          >THE STORY NEVER ENDS <span class="sep">⚡</span></span
+        >
+        <span class="marquee-item">恐れなし <span class="sep">⚡</span></span>
+        <span class="marquee-item"
+          >WITHOUT FEAR <span class="sep">⚡</span></span
+        >
+      </div>
+    </div>
+
+    <!-- 18. FOOTER (enhanced) -->
+    <footer class="footer">
+      <div class="footer-logo">マンガカイ<span>スタジオ</span></div>
+      <ul class="footer-links">
+        <li><a href="#about">Studio</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#genres">Genres</a></li>
+        <li><a href="#guide">Buy</a></li>
+        <li><a href="https://x.com/MangakaiJP" target="_blank">X</a></li>
+      </ul>
+      <p class="footer-copy">
+        &copy; 2026 マンガカイ スタジオ &mdash; MANGAKAI STUDIO &mdash;
+        終わらない物語
+      </p>
+    </footer>
+
+    <!-- 19. LIGHTBOX (keep existing) -->
+    <div class="lightbox" id="lightbox">
+      <img src="" alt="" id="lightboxImg" />
+      <button class="lightbox-close">&times;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
